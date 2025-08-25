@@ -1,0 +1,34 @@
+
+
+
+// Layout
+$mobile: 500px;
+$tablet: 800px;
+$desktop: 1440px;
+
+// Colors
+/// Primary
+$Red: hsl(4, 100%, 67%);
+
+/// Neutral
+$Blue-800: hsl(234, 29%, 20%);
+$Blue-700: hsl(235, 18%, 26%);
+$Grey: hsl(0, 0%,58%);
+$White: hsl(0, 0%, 100%);
+
+// Typography
+/// Body Copy
+$Font-size-paragraph: 16px;
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('');
+}
+
+@mixin display-flex($justify-content, $align-items, $flex-flow, $gap) {
+  display: flex;
+  justify-content: $justify-content;
+  align-items: $align-items;
+  flex-flow: $flex-flow;
+  gap: $gap;
+}

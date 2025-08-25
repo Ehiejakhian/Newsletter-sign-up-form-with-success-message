@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <link rel="stylesheet" href="./dist/css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+</head>
+
+<body>
+
+  <main>
+    <div class="form-container">
+      <h1>Stay updated!</h1>
+      <p>Join 60,000+ product managers receiving monthly updates on:</p>
+
+      <ul>
+        <li>Product discovery and building what matters</li>
+        <li>Measuring to ensure updates are a success</li>
+        <li>And much more!</li>
+      </ul>
+
+      <form  class="signup-form" novalidate>
+        <div class="input-group">
+          <div class="label-and-error">
+            <label for="email">Email address</label>
+            <span class="error-message">Valid email required</span>
+          </div>
+        </div>
+
+        <input type="email" name="email" class="email" placeholder="email@company.com">
+      </form>
+      
+      <button class="btn-submit">Subscribe to monthly newsletter</button>
+    </div>
+
+    <div class="image">
+      <img class="desktop" src="./assets/images/illustration-sign-up-desktop.svg" alt="illustration-sign-up-desktop">
+      <img class="tablet" src="./assets/images/illustration-sign-up-tablet.svg"alt="illustration-sign-up-tablet">
+      <img class="mobile" src="./assets/images/illustration-sign-up-mobile.svg"alt="illustration-sign-up-mobile">
+    </div>
+
+    <div class="success-message">
+      <img src="./assets/images/icon-success.svg">
+      <h1>Thanks for subscribing!</h1>
+
+      <p>A confirmation email has been sent to <span class="success-email"></span> 
+      Please open it and click the button inside to confirm your subscription.</p>
+
+      <button class="btn-dismiss" onclick="dismissMessage()">Dismiss message</button>
+    </div>
+  </main>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://wa.me/+2348142340182?text=Hello%20Ehi%20.%20I%20checked%20your%20Newsletter%20signup%20form%20with%20sucess%20form%20solution!">Ejakhian Ehi Oseiwe</a>.
+  </div>
+  <script src="./dist/js/main.js"></script>
+</body>
+</html>

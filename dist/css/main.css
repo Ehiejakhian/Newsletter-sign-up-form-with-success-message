@@ -1,0 +1,437 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-family: 'Roboto', 'Aptos', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 25px;
+  background: #36384e;
+}
+
+@media (max-width: 500px) {
+  body {
+    min-height: auto;
+    background: #fff;
+  }
+}
+
+body button {
+  font-size: 16px;
+}
+
+main {
+  border-radius: 30px;
+  padding: 25px;
+  background: #fff;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row wrap;
+          flex-flow: row wrap;
+  gap: 25px;
+}
+
+@media (min-width: 801px) {
+  main .tablet, main .mobile {
+    display: none;
+  }
+}
+
+@media (max-width: 800px) {
+  main {
+    border-radius: 30px;
+    overflow: hidden;
+    padding: 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: start;
+        -ms-flex-pack: start;
+            justify-content: start;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: start;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: reverse;
+        -ms-flex-flow: column-reverse;
+            flex-flow: column-reverse;
+    gap: inherit;
+  }
+  main > * {
+    width: 100%;
+    max-width: none;
+  }
+  main .tablet {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+  main .desktop, main .mobile {
+    display: none;
+  }
+}
+
+@media (max-width: 500px) {
+  main {
+    border-radius: 0px;
+    padding: 0;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: start;
+        -ms-flex-pack: start;
+            justify-content: start;
+    -webkit-box-align: start;
+        -ms-flex-align: start;
+            align-items: start;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: reverse;
+        -ms-flex-flow: column-reverse;
+            flex-flow: column-reverse;
+    gap: inherit;
+  }
+  main > * {
+    width: 100%;
+    max-width: none;
+  }
+  main .mobile {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+  main .desktop, main .tablet {
+    display: none;
+  }
+}
+
+main > * {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  max-width: 500px;
+}
+
+main > * > img {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  width: 100%;
+  border-radius: 0px;
+}
+
+.form-container {
+  padding: 25px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: left;
+      -ms-flex-pack: left;
+          justify-content: left;
+  -webkit-box-align: none;
+      -ms-flex-align: none;
+          align-items: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 20px;
+}
+
+.form-container h1 {
+  font-size: 3.2rem;
+}
+
+@media (max-width: 500px) {
+  .form-container h1 {
+    font-size: 2.2rem;
+  }
+}
+
+.form-container ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: left;
+      -ms-flex-pack: left;
+          justify-content: left;
+  -webkit-box-align: none;
+      -ms-flex-align: none;
+          align-items: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 10px;
+}
+
+.form-container ul li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: left;
+      -ms-flex-pack: left;
+          justify-content: left;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row;
+          flex-flow: row;
+  gap: 15px;
+}
+
+.form-container ul li::before {
+  content: url("./images/icon-list.svg");
+}
+
+.form-container .signup-form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: left;
+      -ms-flex-pack: left;
+          justify-content: left;
+  -webkit-box-align: none;
+      -ms-flex-align: none;
+          align-items: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 10px;
+}
+
+.form-container .signup-form .input-group {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: left;
+      -ms-flex-pack: left;
+          justify-content: left;
+  -webkit-box-align: none;
+      -ms-flex-align: none;
+          align-items: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 10px;
+}
+
+.form-container .signup-form .input-group .label-and-error {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: row wrap;
+          flex-flow: row wrap;
+  gap: 15px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.form-container .signup-form .input-group .label-and-error .error-message {
+  font-size: 12px;
+  color: #ff6257;
+  display: none;
+}
+
+.form-container .signup-form .input-group .label-and-error .error-message.error-state {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.form-container .signup-form input {
+  color: #36384e;
+  outline: none;
+  padding: 15px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #949494;
+}
+
+.form-container .signup-form input::-webkit-input-placeholder {
+  color: #949494;
+}
+
+.form-container .signup-form input:-ms-input-placeholder {
+  color: #949494;
+}
+
+.form-container .signup-form input::-ms-input-placeholder {
+  color: #949494;
+}
+
+.form-container .signup-form input::placeholder {
+  color: #949494;
+}
+
+.form-container .signup-form input:focus {
+  border: 2px solid #36384e;
+}
+
+.form-container .signup-form input:hover {
+  cursor: pointer;
+}
+
+.form-container .signup-form input.error-state {
+  background: #ffe7e6;
+  color: #ff6257;
+  border: 2px solid #ff6257;
+}
+
+.form-container button {
+  border: none;
+  padding: 15px 20px;
+  background-color: #242742;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 10px;
+}
+
+.form-container button:hover {
+  cursor: pointer;
+  -webkit-box-shadow: 0px 5px 15px #36384e;
+          box-shadow: 0px 5px 15px #36384e;
+}
+
+.form-container button:active {
+  background: -webkit-gradient(linear, left top, right top, from(#eb2020), color-stop(50%, #ff6257));
+  background: linear-gradient(90deg, #eb2020, #ff6257 50%);
+  -webkit-box-shadow: 0px 5px 15px #ff6257;
+          box-shadow: 0px 5px 15px #ff6257;
+}
+
+.form-container button:focus {
+  border: none;
+  outline: none;
+}
+
+.success-message {
+  padding: 25px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-flow: column;
+          flex-flow: column;
+  gap: 25px;
+  display: none;
+}
+
+@media (max-width: 500px) {
+  .success-message {
+    min-height: 100vh;
+  }
+}
+
+.success-message img {
+  height: 70px;
+  width: 70px;
+}
+
+.success-message h1 {
+  font-size: 3rem;
+}
+
+@media (min-width: 800px) {
+  .success-message h1 {
+    font-size: 3.5rem;
+  }
+}
+
+.success-message p span {
+  font-weight: bold;
+}
+
+.success-message button {
+  width: 100%;
+  font-weight: 700;
+  background: #242742;
+  color: #fff;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  -ms-flex-item-align: end;
+      align-self: flex-end;
+  -webkit-transition: background-color .3s;
+  transition: background-color .3s;
+}
+
+.success-message button:hover {
+  -webkit-box-shadow: 0px 5px 15px #36384e;
+          box-shadow: 0px 5px 15px #36384e;
+  cursor: pointer;
+}
+
+.success-message button:active {
+  background: -webkit-gradient(linear, left top, right top, from(#eb2020), color-stop(50%, #ff6257));
+  background: linear-gradient(90deg, #eb2020, #ff6257 50%);
+  -webkit-box-shadow: 0px 5px 15px #ff6257;
+          box-shadow: 0px 5px 15px #ff6257;
+}
+
+.success-message button:focus {
+  border: none;
+  outline: none;
+}
+
+h1 {
+  color: #242742;
+}
+
+p, li, label {
+  color: #242742;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  color: dodgerblue;
+}
+
+.attribution a {
+  color: #ff6257;
+}
+/*# sourceMappingURL=main.css.map */
